@@ -1,31 +1,3 @@
-var size = 0;
-var placement = 'point';
-
-var style_GiardinodiNinfaeParcodiPantanello_19 = function(feature, resolution){
-    var context = {
-        feature: feature,
-        variables: {}
-    };
-    
-    var labelText = ""; 
-    var value = feature.get("");
-    var labelFont = "10px, sans-serif";
-    var labelFill = "#000000";
-    var bufferColor = "";
-    var bufferWidth = 0;
-    var textAlign = "left";
-    var offsetX = 0;
-    var offsetY = 0;
-    var placement = 'point';
-    if ("" !== null) {
-        labelText = String("");
-    }
-    var style = [ new ol.style.Style({
-        stroke: new ol.style.Stroke({color: 'rgba(188,40,209,1.0)', lineDash: [7.6,3.8], lineCap: 'butt', lineJoin: 'miter', width: 3.8}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth)
-    })];
-
-    return style;
-};
+version https://git-lfs.github.com/spec/v1
+oid sha256:a73430ac44aac84233f77d9917177d2e74ee08e158ceaa65394345d36463f0f0
+size 930

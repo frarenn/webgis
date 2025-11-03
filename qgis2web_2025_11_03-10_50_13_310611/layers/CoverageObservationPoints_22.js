@@ -1,1 +1,3 @@
-var json_CoverageObservationPoints_22 = {"type":"FeatureCollection","name":"CoverageObservationPoints_22","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","codice":"cop_01","fonte":"satellite, drone","desc":"Stazione di controllo","crit":"40"},"geometry":{"type":"Point","coordinates":[12.951757292041227,41.555844327547923]}}]}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ddaaae846256bb6aae11a191e77debc66f3c94a99c89c553646d12db7c461a01
+size 408

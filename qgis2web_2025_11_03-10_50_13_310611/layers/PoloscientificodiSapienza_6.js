@@ -1,1 +1,3 @@
-var json_PoloscientificodiSapienza_6 = {"type":"FeatureCollection","name":"PoloscientificodiSapienza_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"5"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.939027707156994,41.541005601981389],[12.940954358421074,41.540185743720095],[12.936709566850338,41.533877985467555],[12.931727395004375,41.535141727416139],[12.939027707156994,41.541005601981389]]]]}}]}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dad26360e0dcf3fd21f72e208bb73939d4400cee7602aa45f56503f9b9917506
+size 491

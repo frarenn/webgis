@@ -1,1 +1,3 @@
-var json_QualityObservationPoints_23 = {"type":"FeatureCollection","name":"QualityObservationPoints_23","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","codice":"qop_01","tipo":"aria, acqua","desc":"Stazione Canale Acque Alte","crit":"60"},"geometry":{"type":"Point","coordinates":[12.90793296382625,41.58333919544706]}},{"type":"Feature","properties":{"id":"2","codice":"qop_02","tipo":"aria, acqua","desc":"Stazione Ninfa - Rio Martino","crit":"90"},"geometry":{"type":"Point","coordinates":[12.954565770360384,41.569606497709522]}}]}
+version https://git-lfs.github.com/spec/v1
+oid sha256:53ddeff24112722e7bf67caf62c99bb24ea592791d6c2b4fd053b5a303e510a7
+size 617

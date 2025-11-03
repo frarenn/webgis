@@ -1,31 +1,3 @@
-var size = 0;
-var placement = 'point';
-
-var style_Siepifilarialberaturetotali_13 = function(feature, resolution){
-    var context = {
-        feature: feature,
-        variables: {}
-    };
-    
-    var labelText = ""; 
-    var value = feature.get("");
-    var labelFont = "10px, sans-serif";
-    var labelFill = "#000000";
-    var bufferColor = "";
-    var bufferWidth = 0;
-    var textAlign = "left";
-    var offsetX = 0;
-    var offsetY = 0;
-    var placement = 'line';
-    if ("" !== null) {
-        labelText = String("");
-    }
-    var style = [ new ol.style.Style({
-        stroke: new ol.style.Stroke({color: 'rgba(21,121,29,1.0)', lineDash: null, lineCap: 'square', lineJoin: 'bevel', width: 3.8}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth)
-    })];
-
-    return style;
-};
+version https://git-lfs.github.com/spec/v1
+oid sha256:2d76f7665b3c0efa50d85610402e06b6b4b7562482a2a7102d5c3836e754acd9
+size 919
